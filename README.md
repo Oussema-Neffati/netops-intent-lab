@@ -27,7 +27,7 @@ one WAN link created a routing loop (see *What the fault campaign found* below).
 
 ## The network
 
-![Network diagram](docs/images/network-diagram.png)
+<p align="center"><img src="docs/images/network-diagram.png" alt="Network diagram" width="520"></p>
 
 - **16 nodes:** 10 FRRouting routers, 2 access switches, 4 hosts, 22 links.
 - **Two independent providers** (AS 65010 and AS 65020); each site has **two edge
